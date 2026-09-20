@@ -1,0 +1,13 @@
+{
+  "name": "context-vault",
+  "description": "Give Claude durable memory of your job: a starter that interviews you and writes your context files, and a boot skill that loads them safely every session.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luke McCarter",
+    "url": "https://philomath.is"
+  },
+  "homepage": "https://github.com/lukemccarter-ux/share-the-crayons",
+  "repository": "https://github.com/lukemccarter-ux/share-the-crayons",
+  "license": "MIT",
+  "keywords": ["context", "memory", "knowledge-base", "personal-knowledge", "workflow"]
+}

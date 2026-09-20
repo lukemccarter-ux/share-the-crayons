@@ -1,0 +1,24 @@
+{
+  "name": "share-the-crayons",
+  "owner": {
+    "name": "Luke McCarter",
+    "url": "https://philomath.is"
+  },
+  "metadata": {
+    "description": "Practical Claude skills, given away.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "context-vault",
+      "source": "./plugins/context-vault",
+      "description": "Give Claude durable memory of your job: a starter that interviews you and writes your context files, and a boot skill that loads them safely every session.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luke McCarter"
+      },
+      "license": "MIT",
+      "keywords": ["context", "memory", "knowledge-base", "personal-knowledge", "workflow"]
+    }
+  ]
+}

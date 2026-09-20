@@ -1,0 +1,14 @@
+# Local never-publish pattern file with real names in it. Never commit.
+NEVER-PUBLISH.local.md
+NEVER-PUBLISH.local.txt
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Archives built for sharing
+*.zip
