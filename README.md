@@ -20,23 +20,54 @@ you your own.
 
 ## What is in the box
 
-### context-vault
+### Start here: setup-coach (no install, works in the Claude app)
 
-Two skills that pair.
+One prompt. Open [`start-here/setup-coach.md`](start-here/setup-coach.md), use the copy button
+at the top of the file, paste it into a new chat in the Claude app (web, desktop or phone), and
+send. It interviews you one question at a time, then helps you set up three layers:
+
+| Layer | Where it lives | What it does |
+|---|---|---|
+| Always-on rules | Claude's Settings | How you want to be worked with, plus the few facts you're tired of re-explaining, in every chat, every project, every device |
+| One hub | A Google Drive folder, a Notion page, or a Claude project | "Who I am", "How I work" and an Inbox. The one true copy of your notes |
+| A door sign on each project | Each project's instructions | Three lines: what this project is for, and "the important stuff lives in the hub" |
+
+About an hour, in two parts, and you can stop and pick it up later. Anything worth keeping,
+from any project, lands in the same inbox; once a week you say "sort my inbox" and approve what
+goes where. Nothing is saved without you seeing it first.
+
+Already ran an earlier version that made a Hub project? Paste it into a new chat inside that
+project and it upgrades you.
+
+### Then: check-up (a few weeks later, and about monthly after that)
+
+[`start-here/check-up.md`](start-here/check-up.md). Paste it into a new chat inside one of your
+everyday projects. It tests that the three layers still work, fixes what doesn't, one step at a
+time, and only when everything passes offers exactly one next step: first the weekly habit, then
+a first Skill for something you ask Claude to do the same way every week, then one more
+connection if you need it. It keeps a short log in your hub so the next check-up knows where
+you are. Nothing new is offered while anything is broken.
+
+### context-vault (for Claude Code)
+
+Two skills that pair. Same idea as setup-coach, as plain files in a folder you own.
 
 | Skill | What it does |
 |---|---|
 | `context-vault-starter` | Interviews you, one question at a time, then writes four plain markdown files: which copy is canonical, how you want to be worked with, who you are and who is around you, and an index. About twenty minutes. |
 | `context-vault-boot` | The loading ritual for every later session. Finds the folder, runs the freshness check, loads only what the question needs, and states in one line what it loaded. |
 
-The three ideas underneath, which you can adopt without installing anything:
+### The three ideas underneath
+
+Both tools are built on these, and you can adopt them without installing anything:
 
 1. **Decide which copy is canonical, and write it down.** Notes in two places disagree silently.
-2. **Check freshness before you trust the folder.** Sync clients fail quietly.
-3. **Label anything that is not real yet.** `built`, `designed`, `idea`. Only the first is
-   evidence.
+2. **Check freshness before you trust your notes.** Sync clients fail quietly, and a note about
+   you that nobody has reviewed in months is quietly wrong.
+3. **Label anything that is not real yet.** `built`, `designed`, `idea` (setup-coach says
+   running, planned, idea). Only the first is evidence.
 
-## Install
+## Install context-vault
 
 In Claude Code:
 
@@ -47,10 +78,8 @@ In Claude Code:
 
 Then, in a fresh session, say "set up my context vault" and answer the questions.
 
-Not using Claude Code? The skill files are plain markdown. Open
-`plugins/context-vault/skills/context-vault-starter/SKILL.md`, read it, and paste it into a
-conversation. It works fine that way, and you will understand your own setup better for having
-read it.
+Not using Claude Code? Use setup-coach above; it is built for the Claude app. The context-vault
+skill files are plain markdown too, and worth reading for the reasoning behind them.
 
 ## What is deliberately not here
 
