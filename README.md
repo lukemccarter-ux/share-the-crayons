@@ -48,6 +48,21 @@ a first Skill for something you ask Claude to do the same way every week, then o
 connection if you need it. It keeps a short log in your hub so the next check-up knows where
 you are. Nothing new is offered while anything is broken.
 
+### For Limble users: limble-mcp-first-hour (guide plus paste-in prompt, no install)
+
+[`start-here/limble-mcp-first-hour.md`](start-here/limble-mcp-first-hour.md). If you run
+Limble CMMS and want an AI assistant to answer questions from it, this is the first hour: what
+Limble's hosted MCP server is in plain words (a read-only window, not a hand), the connection in
+five steps using Limble's own config block, four calls that prove it works, five first questions
+that pay for themselves the same afternoon, and a dated table of the behaviours that quietly give
+wrong numbers. It ends with a Coach prompt: paste it into a new chat in Claude Desktop, Cursor,
+Claude Code or Copilot and it walks you through setup and your first win one question at a time.
+It never asks for your API key and never offers to change anything in Limble.
+
+Field notes, not vendor documentation. Each behaviour carries the date it was seen and a
+"Still true?" column so you know what to re-test. Checked against Limble's official setup guide
+on 2026-10-07.
+
 ### context-vault (for Claude Code)
 
 Two skills that pair. Same idea as setup-coach, as plain files in a folder you own.
