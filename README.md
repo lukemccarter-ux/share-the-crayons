@@ -1,6 +1,6 @@
 # share the crayons
 
-Practical Claude skills, given away. Built by a maintenance controller who got tired of
+Practical AI help, given away. Mostly for Claude; the AI Report Card works with ChatGPT and Gemini too. Built by a maintenance controller who got tired of
 re-explaining his job to a model every morning.
 
 Everything here is MIT licensed, free, and does not ask for your email.
@@ -19,6 +19,15 @@ The skills in this repo are that setup with every name removed, plus the intervi
 you your own.
 
 ## What is in the box
+
+### If your AI is driving you nuts: report-card (Claude, ChatGPT or Gemini, no install)
+
+[`start-here/report-card.md`](start-here/report-card.md). Paste it into a new chat in the AI app
+you already use. It writes an honest report card on how the two of you work together: your setup,
+what you use it for, how you talk to it, where you get frustrated and what is really going wrong
+underneath, what it keeps having to guess, and the three changes that would help most. It asks you
+nothing and changes nothing. The page at [philomath.is/report-card](https://philomath.is/report-card/)
+has the steps for each app and, when it is open, a free second-opinion review by email.
 
 ### Start here: setup-coach (no install, works in the Claude app)
 
