@@ -1,7 +1,7 @@
 {
   "name": "context-vault",
   "description": "Give Claude durable memory of your job: a starter that interviews you and writes your context files, and a boot skill that loads them safely every session.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Luke McCarter",
     "url": "https://philomath.is"

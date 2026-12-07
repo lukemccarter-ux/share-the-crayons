@@ -77,7 +77,7 @@ After the interview, write all four files using the templates. Rules:
 - Plain markdown, no front matter beyond what the templates show, no HTML.
 - Short lines. One fact per line where possible.
 - Use the person's own words for their role, their people and their preferences. Do not
-  improve their phrasing; they need to recognise themselves in the file.
+  improve their phrasing; they need to recognize themselves in the file.
 - Put today's date in `_precedence.md` under `reviewed:` and in `index.md` under `updated:`.
 - Do not write anything from the never-write list, even if the person mentioned it in the
   interview.
@@ -87,6 +87,19 @@ After the interview, write all four files using the templates. Rules:
 Write the files to the folder they chose if you can. If you cannot write files in this
 environment, present each file in its own code block with the file name as a heading and tell
 them to save each one.
+
+## One repeating job
+
+The vault asks to be re-read every 90 days (`reviewed:` in `_precedence.md`), and that is the
+step people forget. Before the hand-off, ask once: "Your vault wants a quick review every 90
+days. Want a reminder so it happens without you having to remember?" If yes:
+
+Scheduled tasks don't run every three months, and one running in the cloud can't see files
+on their computer, so this one is a calendar entry. Give them a one-line entry to add
+themselves, "Review my context vault (about 15 minutes)", repeating every three months. If you
+can create calendar events here, offer to create it, and do so only after their yes.
+
+If no, move on. Either way, record the answer in the hand-off.
 
 ## Hand-off
 
@@ -98,6 +111,7 @@ Files: _precedence.md, how-i-work.md, who-i-am.md, index.md
 Canonical copy: <where>
 Freshness signal: <what, and how stale is allowed>
 Never-write list: <count> items recorded
+90-day review: <calendar reminder, or none>
 Next: install or read context-vault-boot so every new session loads this folder first.
 ```
 
@@ -109,4 +123,4 @@ person has enough to use tomorrow morning, and that is the point.
 Some people arrive with a pile of existing notes and want them "turned into a vault". Do not
 ingest the pile. Run the interview anyway, using their notes only to skip questions they already
 answer, and write the four files fresh. The pile can be linked from `index.md` as a reference
-folder. A vault built by summarising old notes inherits every stale claim in them, with no tags.
+folder. A vault built by summarizing old notes inherits every stale claim in them, with no tags.

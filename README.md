@@ -42,8 +42,14 @@ send. It interviews you one question at a time, then helps you set up three laye
 | A door sign on each project | Each project's instructions | Three lines: what this project is for, and "the important stuff lives in the hub" |
 
 About an hour, in two parts, and you can stop and pick it up later. Anything worth keeping,
-from any project, lands in the same inbox; once a week you say "sort my inbox" and approve what
-goes where. Nothing is saved without you seeing it first.
+from any project, lands in the same inbox. Once a week the sort comes to you: on a paid plan
+with a Google Drive or Notion hub, a scheduled task lays out where each item belongs, and
+nothing moves until you say go; otherwise a calendar or phone reminder. Nothing is saved or moved without you
+seeing it first.
+
+Every prompt here does the same with anything meant to repeat: it offers to make it a
+scheduled task where your Claude can run one, shows you exactly what the task will do before
+creating it, and falls back to a plain reminder where it can't.
 
 Already ran an earlier version that made a Hub project? Paste it into a new chat inside that
 project and it upgrades you.
@@ -52,10 +58,10 @@ project and it upgrades you.
 
 [`start-here/check-up.md`](start-here/check-up.md). Paste it into a new chat inside one of your
 everyday projects. It tests that the three layers still work, fixes what doesn't, one step at a
-time, and only when everything passes offers exactly one next step: first the weekly habit, then
-a first Skill for something you ask Claude to do the same way every week, then one more
-connection if you need it. It keeps a short log in your hub so the next check-up knows where
-you are. Nothing new is offered while anything is broken.
+time, and only when everything passes offers exactly one next step: first the weekly sort (on a
+schedule if your plan allows), then a first Skill for something you ask Claude to do the same
+way every week, then one more connection if you need it. It keeps a short log in your hub so the
+next check-up knows where you are. Nothing new is offered while anything is broken.
 
 ### For Limble users: limble-mcp-first-hour (guide plus paste-in prompt, no install)
 

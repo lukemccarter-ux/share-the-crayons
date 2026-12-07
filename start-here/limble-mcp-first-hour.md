@@ -4,7 +4,7 @@ What it is in plain words, how to connect it, five questions that pay for themse
 
 Written by a maintenance controller who runs Limble at a multi-site industrial recycling operation and has been asking it questions through an AI assistant since April 2026. Nothing here comes from Limble or from any vendor. Everything is MIT licensed and free.
 
-Last checked against Limble's official setup guide on 2026-10-07, and the Coach prompt was run end to end against a live account the same day. Limble changes things; if a step does not match what you see, trust your screen and tell the Coach what you see.
+Last checked against Limble's official setup guide on 2026-12-06 (the endpoint, headers and config block were unchanged), and the Coach prompt was last run end to end against a live account on 2026-10-07. Limble changes things; if a step does not match what you see, trust your screen and tell the Coach what you see.
 
 ---
 
@@ -229,7 +229,8 @@ Then give me the answer as one short table and the "Check it:" line.
 ## Step 7: Close (about 5 minutes)
 
 Write me a note I can keep, ten lines or fewer: what we connected, which win we ran, the number we got, where I checked it in Limble, the traps that applied, and the one question to ask next time. Tell me that next time I can open a fresh chat, paste this prompt and that note together, and say "continue".
-Then stop. Do not suggest further automation, scripts or integrations unless I ask.
+If the win we ran is one I'd want every week (wins 1 and 4 usually are; win 5 is monthly, so offer a monthly calendar reminder instead), ask once whether I'd like it to come to me on a schedule. The Limble connection lives in this app on this computer, so a scheduled task that runs in the cloud usually can't reach it. First check whether this app can create a scheduled task that runs on this computer and can use the Limble tools (some desktop apps can, and those tasks run only while the computer is on and the app is open). If it can: show me the task's name, when it runs and its exact instructions in a code block, and create it only after my yes. Its instructions must stand on their own: the win's question, the location slice, and the Step 6 discipline block word for word, with "ask me" replaced by "state the date you used as today". Read-only. If you can't confirm it would reach Limble, say so in one line and offer a weekly calendar reminder to paste this prompt and the note instead.
+Then stop. Apart from that one offer, do not suggest further automation, scripts or integrations unless I ask.
 ```
 
 ---
@@ -238,10 +239,10 @@ Then stop. Do not suggest further automation, scripts or integrations unless I a
 
 | Claim | Source | Confidence |
 |---|---|---|
-| Endpoint, headers, config block, supported clients, four verification calls | Limble help centre, "Limble MCP: User Setup Guide", read 2026-10-07 | High |
+| Endpoint, headers, config block, supported clients, four verification calls | Limble help centre, "Limble MCP: User Setup Guide", read 2026-10-07, re-checked 2026-12-06 | High |
 | Super User only; key path; name permanent; secret shown once; account-level across locations | Limble help centre, "Managing API Keys in Limble", read 2026-10-07 | High |
 | Tools are all reads | Tool list seen on one account, 2026-10-07 (60 tools); instruction-tree read documented as read-only 2026-05-03 | High today; re-check with `list_mcp_tools` |
-| The Coach prompt works end to end | Run cold against a live Enterprise account on 2026-10-07 by a separate model acting as coach and tester; the three failures it found (no `help` tool, templates counted as open, page size) are fixed in this version | Medium; one run, win 1 only, no run yet on Cursor or Copilot |
+| The Coach prompt works end to end | Run cold against a live Enterprise account on 2026-10-07 by a separate model acting as coach and tester; the three failures it found (no `help` tool, templates counted as open, page size) are fixed in this version | Medium; one run, win 1 only, no run yet on Cursor or Copilot; the Step 7 schedule offer (added 2026-12-06) is untested |
 | The "Check it" screens named in Step 5 | The author's own Limble account; menu names drift between releases | Medium; if yours differs, tell the Coach what you see |
 | The same Client ID and Secret work on the REST API, which can write | Limble API documentation and our own use; not stated in either help article | High |
 | Phone and web chat cannot send the headers | Inference from how those screens work in 2026 | Medium; test yours |
